@@ -1,8 +1,8 @@
-- 👋 Hi, I’m @anyauu
+- 👋 Hi, I’m @andrii
 - 👀 I’m interested in Videogames
-- 🌱 I’m currently learning c++
+- 🌱 I’m NOT currently learning c++
 - 💞️ I’m looking to collaborate on game engines
-- ⚡ Fun fact: ñejeje
+- ⚡ Fun fact: bujejejje
 
 <!---
 anyauu/anyauu is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
